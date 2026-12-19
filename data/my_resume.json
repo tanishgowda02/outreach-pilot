@@ -1,0 +1,75 @@
+{
+  "name": "Tanish S",
+  "role_target": "Entry-Level AI Engineer",
+  "education": {
+    "degree": "B.Tech in Computer Science Engineering",
+    "institution": "Presidency University, Bangalore",
+    "period": "2023-2027"
+  },
+  "skills": {
+    "languages": ["Python", "JavaScript (ES6)", "SQL (PostgreSQL)", "Java", "HTML5/CSS3"],
+    "ai_and_llm": [
+      "RAG",
+      "Vector Embeddings",
+      "LangGraph",
+      "ChromaDB",
+      "Pydantic",
+      "LangSmith",
+      "Tavily API",
+      "Google Gemini API",
+      "Streamlit"
+    ],
+    "data_and_ml": ["scikit-learn", "pandas", "NumPy", "SciPy", "Matplotlib", "pypdf"],
+    "frameworks": ["FastAPI", "Flask", "React.js", "Tailwind CSS", "Node.js"],
+    "tools_and_concepts": [
+      "Git",
+      "Docker",
+      "Google Cloud Platform (GCP)",
+      "Vercel",
+      "VS Code",
+      "LocalStorage",
+      "Data Structures & Algorithms",
+      "OOP",
+      "RESTful API Design",
+      "LLM Evaluation",
+      "SDLC"
+    ]
+  },
+  "projects": [
+    {
+      "name": "CiteGuard",
+      "period": "December 2026 - Present",
+      "tech": ["Python", "Gemini API", "ChromaDB", "FastAPI", "Pydantic", "Streamlit", "Docker"],
+      "highlights": [
+        "RAG pipeline splitting company PDFs into overlapping page-tagged chunks with Gemini embeddings and ChromaDB.",
+        "Grounded generation citing [Page X] and refusing unanswerable questions.",
+        "Exposed via FastAPI with Pydantic v2 schemas, Streamlit UI, Docker, and an eval script for citation accuracy and refusals."
+      ]
+    },
+    {
+      "name": "OutreachPilot",
+      "period": "December 2026",
+      "tech": ["Python", "LangGraph", "Pydantic", "Tavily API", "LangSmith", "Streamlit"],
+      "highlights": [
+        "Stateful, cyclic LangGraph workflow for job research and grounded cold outreach.",
+        "Pydantic v2 output schemas and conditional self-critique loop with LangSmith tracing and evals."
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "role": "Full-Stack Developer Intern",
+      "company": "Stax Tech",
+      "period": "September 2025 - October 2025",
+      "highlights": [
+        "Built responsive web pages with HTML5, CSS3, and JavaScript.",
+        "Developed component-based UIs in React.js."
+      ]
+    }
+  ],
+  "certifications_and_simulations": [
+    "Oracle Certified AI Foundations Associate (OCI 2025, 95% on 1Z0-1122-25)",
+    "HackerRank Intermediate: JavaScript, Node.js",
+    "JPMorgan Chase & Co. (Forage) Quantitative Research Job Simulation (SciPy forecasting, storage valuation, logistic regression, DP FICO grouping)"
+  ]
+}
