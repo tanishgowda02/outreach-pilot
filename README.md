@@ -2,6 +2,8 @@
 
 An autonomous, source-grounded AI job research and cold outreach agent built with **LangGraph**, **Gemini**, **Tavily**, and **Streamlit**.
 
+**Live Demo:** https://outreach-pilot.streamlit.app
+
 ## Problem Statement
 
 Applying to engineering roles with generic, copy-pasted cold emails gets ignored—and manually researching each company, mapping the right projects from your resume, and keeping the email concise takes too much time per application. On the other hand, asking a raw LLM to "write a cold email" often produces fluffy clichés or hallucinated company details.
@@ -73,7 +75,7 @@ outreach_pilot/
    ```
 3. Add API keys to `.env` (never commit `.env`):
    ```env
-   GOOGLE_API_KEY=your_gemini_key
+   GEMINI_API_KEY=your_gemini_key
    TAVILY_API_KEY=your_tavily_key
    ```
 4. Run locally:
@@ -93,4 +95,4 @@ outreach_pilot/
 - **No programmatic grounding/length guard yet:** Prompts and the critic enforce conciseness and citations rather than deterministic URL-allowlist or word-count assertions.
 - **Scraped job boards can be noisy:** Pasting the JD is currently more reliable than URL scraping on wrapped job portals.
 - **Draft placeholders:** Sign-offs may still emit `[Your Name]` / `[Your Contact Information]` until profile injection is added.
-- **Planned:** Cloud deployment, multi-resume profile switching, and automated evals (`evals/`).
+- **Planned:** Multi-resume profile switching and automated evals (`evals/`).
